@@ -1,0 +1,9 @@
+Options -Indexes
+<IfModule mod_headers.c>
+  <FilesMatch "\.(css|js|svg|otf|ttf)$">
+    Header set Cache-Control "max-age=604800, public"
+  </FilesMatch>
+</IfModule>
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/css application/javascript image/svg+xml
+</IfModule>
