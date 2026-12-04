@@ -1,0 +1,7 @@
+# Secrets and local data: never commit these
+includes/config.php
+storage/*.log
+.env
+.DS_Store
+.idea/
+.vscode/
